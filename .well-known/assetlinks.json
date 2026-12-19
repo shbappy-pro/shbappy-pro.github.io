@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.shbappypro.brandhub",
+        "sha256_cert_fingerprints": ["CA:8E:58:F2:CA:B5:C4:33:20:F3:AF:7A:9C:34:07:31:5B:A6:34:FA:69:C7:20:7B:F2:F6:EC:B1:8C:92:F4:4B"]
+      }
+    }]
